@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport frigorifique à Orléans et dans le Loiret | Les Trajets de Philéas</title>
+    <meta name="description"
+        content="Les Trajets de Philéas propose un service de transport frigorifique pour vos produits frais et surgelés à Orléans et dans le Loiret. Livraison sous température contrôlée, suivi GPS en temps réel et relevés consultables.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <a href="#accueil" class="logo">Les Trajets de Philéas</a>
+
+        <nav>
+            <ul>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#engagements">Engagements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="tel:+33678910111" class="telephone">06 78 91 01 11</a>
+        <a href="#contact" class="bouton-devis">Devis gratuit</a>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <div class="accueil-texte">
+                <h1>Transport frigorifique de produits frais à Orléans et dans le Loiret</h1>
+                <p>Livraison sous température contrôlée, suivi GPS en temps réel et relevés consultables.</p>
+                <a href="#contact" class="bouton-devis">Devis gratuit</a>
+            </div>
+            <img src="camion.jpeg" alt="Camion frigorifique Les Trajets de Philéas">
+        </section>
+        <section id="services">
+            <h2>Nos services</h2>
+
+            <div class="cartes">
+                <div class="carte">
+                    <h3>Livraisons régulières</h3>
+                    <p>Vos produits sont livrés chaque semaine, aux jours et horaires convenus ensemble.</p>
+                </div>
+
+                <div class="carte">
+                    <h3>Livraisons ponctuelles et urgentes</h3>
+                    <p>Un besoin imprévu ? Nous livrons rapidement, selon nos disponibilités.</p>
+                </div>
+
+                <div class="carte">
+                    <h3>Frais et surgelé</h3>
+                    <p>Vos marchandises voyagent à la bonne température, de -20&nbsp;°C à +4&nbsp;°C.</p>
+                </div>
+            </div>
+        </section>
+        <section id="engagements">
+            <h2>Nos engagements</h2>
+
+            <div class="cartes">
+                <div class="carte">
+                    <span class="icone" aria-hidden="true">📍</span>
+                    <h3>Suivi GPS en temps réel</h3>
+                    <p>Visualisez l'avancement de votre livraison et son heure d'arrivée estimée.</p>
+                </div>
+
+                <div class="carte">
+                    <span class="icone" aria-hidden="true">🌡️</span>
+                    <h3>Maîtrise de la température</h3>
+                    <p>Suivi des températures et relevés consultables pour vos marchandises.</p>
+                </div>
+
+                <div class="carte">
+                    <span class="icone" aria-hidden="true">🧼</span>
+                    <h3>Hygiène irréprochable</h3>
+                    <p>Registre de nettoyage daté et consultable pour notre véhicule.</p>
+                </div>
+            </div>
+        </section>
+        <section id="avis">
+            <h2>Ils nous font confiance</h2>
+            <p class="mention">Avis fictifs – projet de formation</p>
+
+            <div class="cartes">
+                <div class="carte">
+                    <h3>Le Comptoir d'Olivet</h3>
+                    <p class="note" aria-label="Note : 5 sur 5">★★★★★</p>
+                    <blockquote>« Nous faisons appel à TDP tous les mardis matin. Les livraisons sont toujours
+                        ponctuelles et c'est agréable d'avoir un contact direct. »</blockquote>
+                </div>
+
+                <div class="carte">
+                    <h3>Sakura Sushi</h3>
+                    <p class="note" aria-label="Note : 5 sur 5">★★★★★</p>
+                    <blockquote>« Les horaires sont respectés et nous sommes informés de l'arrivée de notre commande. »
+                    </blockquote>
+                </div>
+
+                <div class="carte">
+                    <h3>Le Bistrot des Halles</h3>
+                    <p class="note" aria-label="Note : 4 sur 5">★★★★☆</p>
+                    <blockquote>« Un service pratique, avec de la flexibilité quand un besoin ponctuel se présente. »
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+        <section id="chiffres">
+            <h2>TDP en quelques chiffres</h2>
+
+            <ul class="chiffres">
+                <li><strong>20&nbsp;m³</strong> Capacité de notre camion frigorifique</li>
+                <li><strong>-20&nbsp;°C à +4&nbsp;°C</strong> Températures maîtrisées</li>
+                <li><strong>45</strong> Tout le Loiret desservi</li>
+                <li><strong>1</strong> Interlocuteur unique</li>
+                <li><strong>5/7</strong> Livraisons du lundi au vendredi</li>
+            </ul>
+        </section>
+        <section id="contact">
+            <h2>Un besoin en transport frigorifique ? Parlons-en !</h2>
+            <p>Restaurateur ou épicerie fine à Orléans et dans le Loiret ? Demandez votre devis gratuit et sans
+                engagement.</p>
+
+            <form class="formulaire-devis">
+                <label for="nom">Nom et établissement</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone">
+
+                <label for="type">Type de livraison</label>
+                <select id="type" name="type">
+                    <option value="reguliere">Livraison régulière</option>
+                    <option value="ponctuelle">Livraison ponctuelle ou urgente</option>
+                </select>
+
+                <label for="message">Votre besoin (marchandises, fréquence, adresse de livraison)</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <label>
+                    <input type="checkbox" name="rgpd" required>
+                    J'accepte que mes données soient utilisées pour traiter ma demande de devis.
+                </label>
+
+                <button type="submit">Envoyer ma demande</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-colonne">
+            <p><strong>Les Trajets de Philéas</strong></p>
+            <address>
+                12 rue des Glacières, 45000 Orléans<br>
+                <a href="tel:+33678910111">06 78 91 01 11</a><br>
+                <a href="mailto:contact@tdp-transport.fr">contact@tdp-transport.fr</a>
+            </address>
+            <p>Lundi au vendredi : 9h-12h / 14h-17h</p>
+        </div>
+
+        <nav class="footer-colonne" aria-label="Liens utiles">
+            <ul>
+                <li><a href="#services">Nos services</a></li>
+                <li><a href="#contact">Devis gratuit</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+                <li><a href="confidentialite.html">Politique de confidentialité</a></li>
+            </ul>
+        </nav>
+
+        <div class="footer-colonne">
+            <p>SIREN : 123 231 312</p>
+            <p>© 2026 Les Trajets de Philéas</p>
+        </div>
+    </footer>
+</body>
+
+</html>
