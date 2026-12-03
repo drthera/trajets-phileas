@@ -190,3 +190,63 @@ section {
     color: var(--vert);
     align-self: center;
 }
+/* ===== Contact ===== */
+#contact > p {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.formulaire-devis {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.formulaire-devis label {
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.formulaire-devis input,
+.formulaire-devis select,
+.formulaire-devis textarea {
+    font: inherit;
+    padding: 12px;
+    border: 1px solid #c9c4bc;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.formulaire-devis input:focus,
+.formulaire-devis select:focus,
+.formulaire-devis textarea:focus {
+    outline: 2px solid var(--vert);
+    border-color: var(--vert);
+}
+
+.formulaire-devis .consentement {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    font-weight: normal;
+    font-size: 0.9rem;
+}
+
+.formulaire-devis button {
+    align-self: flex-start;
+    margin-top: 16px;
+    padding: 12px 24px;
+    font: inherit;
+    font-weight: bold;
+    color: var(--blanc-casse);
+    background-color: var(--vert);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.formulaire-devis button:hover {
+    background-color: #17543a;
+}
