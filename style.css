@@ -250,3 +250,27 @@ section {
 .formulaire-devis button:hover {
     background-color: #17543a;
 }
+/* ===== Pied de page ===== */
+footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    padding: 48px max(32px, calc((100% - 1200px) / 2));
+    background-color: var(--vert);
+    color: var(--blanc-casse);
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: var(--blanc-casse);
+}
+
+footer address {
+    font-style: normal;
+}
+
+footer nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
