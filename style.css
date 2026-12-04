@@ -293,6 +293,34 @@ header {
     position: relative;
 }
 
+
+
+.logo {
+    margin-right: auto;
+    white-space: nowrap;
+}
+
+.tel-texte {
+    display: none;
+}
+
+.telephone {
+    font-size: 1.4rem;
+}
+
+.telephone {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icone-tel {
+    width: 24px;
+    height: 24px;
+    border-radius: 0;
+    filter: invert(1);
+}
+
 /* ===== Mobile (écrans de 768 px ou moins) ===== */
 @media (max-width: 768px) {
     header {
@@ -364,35 +392,9 @@ header {
         flex-direction: column;
         gap: 16px;
     }
-    
+
     header {
-    padding: 12px 20px;
-    gap: 16px;
-}
-
-.logo {
-    margin-right: auto;
-    white-space: nowrap;
-}
-
-.tel-texte {
-    display: none;
-}
-
-.telephone {
-    font-size: 1.4rem;
-}
-}
-
-.telephone {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.icone-tel {
-    width: 24px;
-    height: 24px;
-    border-radius: 0;
-    filter: invert(1);
+        padding: 12px 20px;
+        gap: 16px;
+    }
 }
