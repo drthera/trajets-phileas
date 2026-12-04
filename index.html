@@ -8,6 +8,7 @@
     <meta name="description"
         content="Les Trajets de Philéas propose un service de transport frigorifique pour vos produits frais et surgelés à Orléans et dans le Loiret. Livraison sous température contrôlée, suivi GPS en temps réel et relevés consultables.">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <script src="script.js" defer></script>
 </head>
 
@@ -39,7 +40,11 @@
                 <p>Livraison sous température contrôlée, suivi GPS en temps réel et relevés consultables.</p>
                 <a href="#contact" class="bouton-devis">Devis gratuit</a>
             </div>
-            <img src="camion.webp" alt="Camion frigorifique Les Trajets de Philéas" width="1200" height="800" fetchpriority="high">
+            <img src="camion-1200.webp"
+                srcset="camion-600.webp 600w, camion-1200.webp 1200w"
+                sizes="(max-width: 768px) 100vw, 50vw"
+                alt="Camion frigorifique Les Trajets de Philéas"
+                width="1200" height="800" fetchpriority="high">
         </section>
         <section id="services">
             <h2>Nos services</h2>
