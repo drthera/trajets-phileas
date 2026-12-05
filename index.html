@@ -132,7 +132,7 @@
             <p>Restaurateur ou épicerie fine à Orléans et dans le Loiret ? Demandez votre devis gratuit et sans
                 engagement.</p>
 
-            <form class="formulaire-devis">
+            <form class="formulaire-devis" action="https://formspree.io/f/mbgyjjzq" method="POST">
                 <label for="nom">Nom et établissement</label>
                 <input type="text" id="nom" name="nom" required>
 
@@ -156,6 +156,7 @@
                     J'accepte que mes données soient utilisées pour traiter ma demande de devis.
                 </label>
 
+                <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
                 <button type="submit">Envoyer ma demande</button>
             </form>
         </section>
