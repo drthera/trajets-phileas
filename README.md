@@ -2,7 +2,7 @@
 
 Site vitrine d'une entreprise **fictive** de transport frigorifique à Orléans, réalisé dans le cadre de mon apprentissage du développement web.
 
-🔗 **Site en ligne :** https://drthera.github.io/trajets-phileas/
+**Site en ligne :** https://drthera.github.io/trajets-phileas/
 
 ## Aperçu
 

@@ -321,6 +321,25 @@ header {
     filter: invert(1);
 }
 
+.page-legale {
+    max-width: 800px;
+}
+
+.page-legale h2 {
+    text-align: left;
+    font-size: 1.4rem;
+    margin: 32px 0 8px;
+}
+
+.page-legale h1 {
+    margin-bottom: 8px;
+}
+
+.page-legale .mention {
+    margin-top: 0;
+    text-align: left;
+}
+
 /* ===== Mobile (écrans de 768 px ou moins) ===== */
 @media (max-width: 768px) {
     header {
