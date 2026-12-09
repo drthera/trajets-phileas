@@ -340,6 +340,18 @@ header {
     text-align: left;
 }
 
+#message-formulaire {
+    font-weight: 600;
+}
+
+#message-formulaire.succes {
+    color: var(--vert);
+}
+
+#message-formulaire.erreur {
+    color: #b3261e;
+}
+
 /* ===== Mobile (écrans de 768 px ou moins) ===== */
 @media (max-width: 768px) {
     header {

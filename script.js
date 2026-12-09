@@ -32,7 +32,7 @@ formulaire.addEventListener('submit', async (evenement) => {
 
         if (reponse.ok) {
             formulaire.reset();
-            message.textContent = 'Merci ! Votre demande de devis a bien été envoyée. Nous vous répondons sous 24 h.';
+            message.textContent = 'Merci ! Votre demande de devis a bien été envoyée. Nous vous répondons sous 24\u00A0h.';
             message.className = 'succes';
         } else {
             throw new Error('Réponse refusée');
