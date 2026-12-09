@@ -123,7 +123,18 @@ h2 {
 }
 
 .icone {
-    font-size: 2rem;
+    display: block;
+    width: 56px;
+    height: 56px;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 50%;
+    background-color: #e6f0ea;
+    fill: none;
+    stroke: var(--vert);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .mention {
@@ -395,6 +406,14 @@ header {
     width: 18px;
     height: 18px;
     accent-color: var(--vert);
+}
+
+#engagements .carte {
+    text-align: center;
+}
+
+#engagements .icone {
+    margin: 0 auto 12px;
 }
 
 /* ===== Mobile (écrans de 768 px ou moins) ===== */
