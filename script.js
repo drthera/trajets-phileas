@@ -15,33 +15,35 @@ menu.querySelectorAll('a').forEach((lien) => {
 const formulaire = document.querySelector('.formulaire-devis');
 const message = document.querySelector('#message-formulaire');
 
-formulaire.addEventListener('submit', async (evenement) => {
-    evenement.preventDefault();
+if (formulaire) {
+    formulaire.addEventListener('submit', async (evenement) => {
+        evenement.preventDefault();
 
-    const bouton = formulaire.querySelector('button[type="submit"]');
-    bouton.disabled = true;
-    bouton.textContent = 'Envoi en cours…';
-    message.textContent = '';
+        const bouton = formulaire.querySelector('button[type="submit"]');
+        bouton.disabled = true;
+        bouton.textContent = 'Envoi en cours…';
+        message.textContent = '';
 
-    try {
-        const reponse = await fetch(formulaire.action, {
-            method: 'POST',
-            body: new FormData(formulaire),
-            headers: { Accept: 'application/json' }
-        });
+        try {
+            const reponse = await fetch(formulaire.action, {
+                method: 'POST',
+                body: new FormData(formulaire),
+                headers: { Accept: 'application/json' }
+            });
 
-        if (reponse.ok) {
-            formulaire.reset();
-            message.textContent = 'Merci ! Votre demande de devis a bien été envoyée. Nous vous répondons sous 24\u00A0h.';
-            message.className = 'succes';
-        } else {
-            throw new Error('Réponse refusée');
+            if (reponse.ok) {
+                formulaire.reset();
+                message.textContent = 'Merci ! Votre demande de devis a bien été envoyée. Nous vous répondons sous 24\u00A0h.';
+                message.className = 'succes';
+            } else {
+                throw new Error('Réponse refusée');
+            }
+        } catch (erreur) {
+            message.textContent = "Désolé, l'envoi a échoué. Appelez-nous au 06 78 91 01 11.";
+            message.className = 'erreur';
+        } finally {
+            bouton.disabled = false;
+            bouton.textContent = 'Envoyer ma demande';
         }
-    } catch (erreur) {
-        message.textContent = "Désolé, l'envoi a échoué. Appelez-nous au 06 78 91 01 11.";
-        message.className = 'erreur';
-    } finally {
-        bouton.disabled = false;
-        bouton.textContent = 'Envoyer ma demande';
-    }
-});
+    });
+}
