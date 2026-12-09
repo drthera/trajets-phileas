@@ -332,7 +332,7 @@ header {
     filter: invert(1);
 }
 
-.page-legale {
+.page-legale > * {
     max-width: 800px;
 }
 
