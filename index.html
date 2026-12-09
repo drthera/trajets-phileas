@@ -140,11 +140,17 @@
                 <label for="telephone">Téléphone</label>
                 <input type="tel" id="telephone" name="telephone">
 
-                <label for="type">Type de livraison</label>
-                <select id="type" name="type">
-                    <option value="reguliere">Livraison régulière</option>
-                    <option value="ponctuelle">Livraison ponctuelle ou urgente</option>
-                </select>
+                <fieldset class="choix-livraison">
+                    <legend>Type de livraison</legend>
+                    <label class="option">
+                        <input type="radio" name="type" value="reguliere" checked>
+                        Livraison régulière
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="type" value="ponctuelle">
+                        Livraison ponctuelle ou urgente
+                    </label>
+                </fieldset>
 
                 <label for="message">Votre besoin (marchandises, fréquence, adresse de livraison)</label>
                 <textarea id="message" name="message" rows="5" required></textarea>

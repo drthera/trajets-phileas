@@ -48,7 +48,9 @@ Site vitrine d'une entreprise **fictive** de transport frigorifique à Orléans,
 
 | Performance | Accessibilité | Bonnes pratiques | SEO |
 |:---:|:---:|:---:|:---:|
-| 98 | 100 | 100 | 100 |
+| 89 | 100 | 100 | 100 |
+
+*Mesuré sur le site en ligne, en mode mobile (décembre 2026).*
 
 ## Technologies et points clés
 
@@ -58,10 +60,11 @@ Site vitrine d'une entreprise **fictive** de transport frigorifique à Orléans,
 - Images optimisées (WebP, `srcset`) : de 8,95 Mo à 242 Ko
 - Déploiement continu avec GitHub Pages
 
-## À venir
+## Pistes d'amélioration
 
-- Formulaire de devis fonctionnel
-- Pages mentions légales et politique de confidentialité
+- Mutualiser l'en-tête et le pied de page entre les pages (générateur de site statique)
+- Ajouter les en-têtes de sécurité HTTP (CSP, HSTS) via un hébergeur qui les permet
+- Référencement local : Google Search Console, sitemap.xml, données structurées
 
 ---
 
